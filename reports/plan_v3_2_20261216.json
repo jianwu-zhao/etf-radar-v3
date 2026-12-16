@@ -1,51 +1,10 @@
 {
-  "generated_at": "2026-12-16T11:15:59.709855+08:00",
+  "generated_at": "2026-12-17T02:23:56.586635+08:00",
   "date": "20261216",
-  "market_regime": "强空",
-  "target_position": 0.1,
-  "etf_total": 0.0522,
-  "cash": 0.9478,
-  "positions": [
-    {
-      "code": "159980",
-      "name": "159980",
-      "price": 1.815,
-      "change_pct": 0.17,
-      "rsi14": 31.36,
-      "rsi6": 26.49,
-      "ma5": 1.842,
-      "ma10": 1.863,
-      "ma20": 1.873,
-      "ma60": 2.029,
-      "momentum_20": -9.2,
-      "momentum_60": -14.59,
-      "volatility_20": 1.32,
-      "volume_ratio": 0.3,
-      "relative_strength": -9.62,
-      "macd": {
-        "macd": -0.0486,
-        "signal": -0.0491,
-        "histogram": 0.0005
-      },
-      "bollinger": {
-        "middle": 1.873,
-        "upper": 1.949,
-        "lower": 1.797,
-        "width": 0.153,
-        "percent_b": 11.95
-      },
-      "atr14": 0.038,
-      "score": 60,
-      "action": "可买",
-      "stop": 1.739,
-      "take_profit": 1.929,
-      "theme": "有色商品",
-      "sector": "有色",
-      "weight": 0.0522,
-      "intra_signal": "unknown",
-      "intra_rsi14": null,
-      "intra_macd_hist": 0
-    }
-  ],
+  "market_regime": "中性",
+  "target_position": 0.5,
+  "etf_total": 0,
+  "cash": 1,
+  "positions": [],
   "all_scanned": 30
 }
